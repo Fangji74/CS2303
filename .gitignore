@@ -1,0 +1,39 @@
+# Build outputs
+build/
+*.o
+*.d
+*.a
+*.so
+*.dylib
+*.exe
+
+# Sanitizer / coverage artifacts
+*.gcda
+*.gcno
+*.gcov
+asan.log*
+tsan.log*
+
+# Runtime agent state
+.agent/
+
+# Test/runtime caches and leftovers
+__pycache__/
+*.py[cod]
+tests/.mock_script_*.json
+
+# Local editor/OS files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local temporary files
+*.tmp
+*.log
+
+# Generated archives
+*.tar
+*.tar.gz
+*.tgz
+*.zip
